@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passaporte Italiano - Aula 28</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfcfc;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Lora', serif;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      padding: 15px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+      color: #333;
+      border: 1px solid #ddd;
+    }
+    h2 {
+      color: #005a2c; /* Verde escuro */
+      border-bottom: 2px solid #CD212A; /* Vermelho */
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+    h3 {
+      color: #b21b22; /* Vermelho escuro */
+    }
+    code {
+      background: #eef8f2;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 0.95em;
+      border: 1px solid #d0e8d9;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 1em;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      background-color: #008C45; /* Verde */
+      color: white;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+    /* Estilo atualizado para o botão de áudio */
+    .audio-button {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1.3em;
+      color: #CD212A;
+      transition: transform 0.2s;
+      padding: 0;
+      margin-left: 5px;
+      vertical-align: middle;
+    }
+    .audio-button:hover {
+        transform: scale(1.2);
+    }
+    .nota-gramatical, .nota-dica, .bloco-cultural {
+      background: #fdfbeA;
+      border-left: 5px solid #008C45; /* Verde */
+      padding: 15px 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .nota-dica { border-left-color: #CD212A; background: #fff0f1; }
+    .bloco-cultural { border-left-color: #005a2c; background: #eef8f2; }
+    .secao-exercicios {
+      background-color: #f4f9ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 25px 0;
+      border: 1px solid #d1e3ff;
+    }
+    .exercise-list li { margin-bottom: 15px; }
+    .pronuncia-guia {
+        font-style: italic;
+        color: #555;
+    }
+    .ipa {
+        font-family: 'Courier New', Courier, monospace;
+        color: #444;
+    }
+    .gabarito-section {
+        background-color: #fff8e1;
+        border: 1px solid #ffecb3;
+        padding: 20px;
+        margin-top: 40px;
+        border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>📘 Aula 28: Falando sobre Livros e Filmes 🇮🇹<br>(Parlando di Libri e Film)</h1>
+
+<!-- Introdução -->
+<h2>1. Introdução</h2>
+<p><em>Ciao!</em> Bem-vindo(a) à aula 28. Falar sobre cultura, como livros e filmes, é uma ótima maneira de aprofundar uma conversa e compartilhar opiniões. Para fazer isso de forma mais natural e evitar repetições, vamos aprender a usar uma das partículas mais versáteis e importantes do italiano: <strong>ne</strong>. Com "ne", você poderá dizer "li três deles" ou "o que você acha disso?" de forma concisa e elegante. Dominar o uso de "ne", especialmente com o Passato Prossimo, é uma habilidade chave do nível B1. <em>Sei pronto/a a dare la tua opinione?</em> (Você está pronto/a para dar sua opinião?)</p>
+
+<!-- Vocabulário -->
+<h2>2. Vocabulário-chave: Livros, Filmes e Opiniões</h2>
+<table>
+  <tr>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+  </tr>
+  <tr>
+    <td><strong>Il libro</strong> <button class="audio-button" onclick="playAudio('Il libro')">🔊</button></td>
+    <td>O livro<br><span class="ipa">/il ˈli.bro/</span><br><span class="pronuncia-guia">(Il LÍ-bro)</span></td>
+    <td><strong>La trama</strong> <button class="audio-button" onclick="playAudio('La trama')">🔊</button></td>
+    <td>O enredo<br><span class="ipa">/la ˈtra.ma/</span><br><span class="pronuncia-guia">(La TRÁ-ma)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il film</strong> <button class="audio-button" onclick="playAudio('Il film')">🔊</button></td>
+    <td>O filme<br><span class="ipa">/il ˈfilm/</span><br><span class="pronuncia-guia">(Il film)</span></td>
+    <td><strong>Il personaggio</strong> <button class="audio-button" onclick="playAudio('Il personaggio')">🔊</button></td>
+    <td>O personagem<br><span class="ipa">/il per.soˈnad.dʒo/</span><br><span class="pronuncia-guia">(Il per-so-NÁ-djo)</span></td>
+  </tr>
+  <tr>
+    <td><strong>L'autore / L'autrice</strong> <button class="audio-button" onclick="playAudio('L\'autore')">🔊</button></td>
+    <td>O autor / A autora<br><span class="ipa">/lauˈto.re/, /lauˈtri.tʃe/</span><br><span class="pronuncia-guia">(Lau-TÔ-re / Lau-TRÍ-tche)</span></td>
+    <td><strong>Il genere</strong> <button class="audio-button" onclick="playAudio('Il genere')">🔊</button></td>
+    <td>O gênero<br><span class="ipa">/il ˈdʒɛ.ne.re/</span><br><span class="pronuncia-guia">(Il DJÉ-ne-re)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Il regista</strong> <button class="audio-button" onclick="playAudio('Il regista')">🔊</button></td>
+    <td>O diretor (de cinema)<br><span class="ipa">/il reˈdʒi.sta/</span><br><span class="pronuncia-guia">(Il re-DJÍS-ta)</span></td>
+    <td><strong>Il romanzo</strong> <button class="audio-button" onclick="playAudio('Il romanzo')">🔊</button></td>
+    <td>O romance<br><span class="ipa">/il roˈman.dzo/</span><br><span class="pronuncia-guia">(Il ro-MÁN-dzo)</span></td>
+  </tr>
+  <tr>
+    <td><strong>L'attore / L'attrice</strong> <button class="audio-button" onclick="playAudio('L\'attore')">🔊</button></td>
+    <td>O ator / A atriz<br><span class="ipa">/latˈto.re/, /latˈtri.tʃe/</span><br><span class="pronuncia-guia">(Lat-TÔ-re / Lat-TRÍ-tche)</span></td>
+    <td><strong>La commedia</strong> <button class="audio-button" onclick="playAudio('La commedia')">🔊</button></td>
+    <td>A comédia<br><span class="ipa">/la komˈmɛ.dja/</span><br><span class="pronuncia-guia">(La com-MÉ-dia)</span></td>
+  </tr>
+   <tr>
+    <td><strong>La pagina</strong> <button class="audio-button" onclick="playAudio('La pagina')">🔊</button></td>
+    <td>A página<br><span class="ipa">/la ˈpa.dʒi.na/</span><br><span class="pronuncia-guia">(La PÁ-dji-na)</span></td>
+    <td><strong>Il dramma</strong> <button class="audio-button" onclick="playAudio('Il dramma')">🔊</button></td>
+    <td>O drama<br><span class="ipa">/il ˈdram.ma/</span><br><span class="pronuncia-guia">(Il DRÁM-ma)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Il capitolo</strong> <button class="audio-button" onclick="playAudio('Il capitolo')">🔊</button></td>
+    <td>O capítulo<br><span class="ipa">/il kaˈpi.to.lo/</span><br><span class="pronuncia-guia">(Il ca-PÍ-to-lo)</span></td>
+    <td><strong>L'opinione</strong> <button class="audio-button" onclick="playAudio('L\'opinione')">🔊</button></td>
+    <td>A opinião<br><span class="ipa">/lo.piˈnjo.ne/</span><br><span class="pronuncia-guia">(Lo-pi-NIÔ-ne)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Il titolo</strong> <button class="audio-button" onclick="playAudio('Il titolo')">🔊</button></td>
+    <td>O título<br><span class="ipa">/il ˈti.to.lo/</span><br><span class="pronuncia-guia">(Il TÍ-to-lo)</span></td>
+    <td><strong>La recensione</strong> <button class="audio-button" onclick="playAudio('La recensione')">🔊</button></td>
+    <td>A resenha<br><span class="ipa">/la re.tʃenˈsjo.ne/</span><br><span class="pronuncia-guia">(La re-tchen-SIÔ-ne)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Consigliare</strong> <button class="audio-button" onclick="playAudio('Consigliare')">🔊</button></td>
+    <td>Aconselhar, Recomendar<br><span class="ipa">/kon.siʎˈʎa.re/</span><br><span class="pronuncia-guia">(Con-si-LHIÁ-re)</span></td>
+    <td><strong>Bello / Brutto</strong> <button class="audio-button" onclick="playAudio('Bello')">🔊</button></td>
+    <td>Bonito / Feio<br><span class="ipa">/ˈbɛl.lo/, /ˈbrut.to/</span><br><span class="pronuncia-guia">(BÉL-lo / BRÚT-to)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Piacere</strong> <button class="audio-button" onclick="playAudio('Piacere')">🔊</button></td>
+    <td>Gostar<br><span class="ipa">/pjaˈtʃe.re/</span><br><span class="pronuncia-guia">(Pia-TCHÊ-re)</span></td>
+    <td><strong>Divertente / Noioso</strong> <button class="audio-button" onclick="playAudio('Divertente')">🔊</button></td>
+    <td>Divertido / Entediante<br><span class="ipa">/di.verˈtɛn.te/, /noˈjo.zo/</span><br><span class="pronuncia-guia">(Di-ver-TÊN-te / Noi-Ô-zo)</span></td>
+  </tr>
+</table>
+
+<!-- Gramática Essencial -->
+<h2>3. Gramática Essencial</h2>
+<div class="nota-gramatical">
+  <h4>💡 La Particella NE</h4>
+  <p>A partícula "ne" é um pronome que geralmente significa "disso", "daí", "deles/delas". Ela é usada para substituir um complemento introduzido pela preposição <strong>DI</strong> ou para indicar uma quantidade.</p>
+  
+  <h4>Uso 1: Para indicar Quantidade (Partitivo)</h4>
+  <p>O uso mais comum de "ne" é para substituir um substantivo introduzido por um artigo partitivo (<em>del, della...</em>) ou uma expressão de quantidade (<em>molti, pochi, un chilo, tre, un po'...</em>).</p>
+   <table>
+    <tr><th>Frase Original</th><th>Frase com NE + Áudio</th><th>Análise</th></tr>
+    <tr><td>- Quanti libri hai?<br>- Ho <strong>molti libri</strong>.</td><td>- Quanti libri hai?<br>- <strong>Ne</strong> ho molti. <button class="audio-button" onclick="playAudio('Ne ho molti')">🔊</button></td><td>`Ne` substitui `di libri`. A quantidade `molti` permanece.</td></tr>
+    <tr><td>- Vuoi delle fragole?<br>- Sì, vorrei <strong>un chilo di fragole</strong>.</td><td>- Vuoi delle fragole?<br>- Sì, <strong>ne</strong> vorrei un chilo. <button class="audio-button" onclick="playAudio('Sì, ne vorrei un chilo.')">🔊</button></td><td>`Ne` substitui `di fragole`. A quantidade `un chilo` permanece.</td></tr>
+     <tr><td>- Hai visto dei film di Fellini?<br>- Sì, ho visto <strong>alcuni film</strong>.</td><td>- Hai visto dei film di Fellini?<br>- Sì, <strong>ne</strong> ho visti alcuni. <button class="audio-button" onclick="playAudio('Sì, ne ho visti alcuni.')">🔊</button></td><td>`Ne` substitui `di film`.</td></tr>
+  </table>
+   <p><strong>Regra de Ouro com o Passato Prossimo:</strong> Se você usa "ne" com o Passato Prossimo e especifica uma quantidade, o <strong>particípio passado DEVE concordar em gênero e número com a coisa que "ne" substitui</strong>.</p>
+    <ul>
+       <li>Ho comprato <strong>le mele</strong>. -> <strong>Ne</strong> ho comprat<strong>e</strong> tre. (<em>comprate</em> concorda com <em>mele</em>, feminino plural).</li>
+       <li>Ho visto <strong>il film</strong>. -> <strong>Ne</strong> ho vist<strong>o</strong> solo uno. (<em>visto</em> concorda com <em>film</em>, masculino singular).</li>
+        <li>Hai letto <strong>i libri</strong>? -> Sì, <strong>ne</strong> ho lett<strong>i</strong> due. (<em>letti</em> concorda com <em>libri</em>, masculino plural).</li>
+   </ul>
+    <p>Se nenhuma quantidade é especificada, o particípio não concorda (ex: <em>Hai parlato di politica? Sì, <strong>ne</strong> ho parlat<strong>o</strong>.</em>).</p>
+
+  <h4>Uso 2: Para substituir um argumento introduzido por "DI" ("sobre isso", "disso")</h4>
+  <p>"Ne" também substitui um complemento que significa "sobre este assunto", "a respeito disso".</p>
+    <table>
+        <tr><th>Frase Original</th><th>Frase com NE + Áudio</th><th>Análise</th></tr>
+        <tr><td>- Cosa pensi <strong>di questo film</strong>?</td><td>- Cosa <strong>ne</strong> pensi? <button class="audio-button" onclick="playAudio('Cosa ne pensi?')">🔊</button></td><td>`Ne` substitui `di questo film`.</td></tr>
+        <tr><td>- Hai bisogno <strong>di aiuto</strong>?</td><td>- Sì, <strong>ne</strong> ho bisogno. <button class="audio-button" onclick="playAudio('Sì, ne ho bisogno.')">🔊</button></td><td>`Ne` substitui `di aiuto`.</td></tr>
+        <tr><td>- Sei sicuro <strong>di questa decisione</strong>?</td><td>- Sì, <strong>ne</strong> sono sicuro. <button class="audio-button" onclick="playAudio('Sì, ne sono sicuro.')">🔊</button></td><td>`Ne` substitui `di questa decisione`.</td></tr>
+    </table>
+</div>
+
+<!-- Frases Essenciais -->
+<h2>4. Frases Essenciais para o Dia a Dia</h2>
+<table>
+    <tr><th>Italiano + Áudio</th><th>Pronúncia (IPA / Simplificada)</th><th>Tradução</th></tr>
+    <tr><td>1. Hai letto l'ultimo libro di Elena Ferrante? <button class="audio-button" onclick="playAudio('Hai letto l\'ultimo libro di Elena Ferrante?')">🔊</button></td><td><span class="ipa">/ˈai ˈlɛt.to ˈlul.ti.mo ˈli.bro di ˈɛ.le.na ferˈran.te/</span><br><span class="pronuncia-guia">(Ái LÉT-to LÚL-ti-mo LÍ-bro di É-le-na fer-RÁN-te?)</span></td><td>Você leu o último livro da Elena Ferrante?</td></tr>
+    <tr><td>2. No, non l'ho ancora letto. Tu cosa ne pensi? <button class="audio-button" onclick="playAudio('No, non l\'ho ancora letto. Tu cosa ne pensi?')">🔊</button></td><td><span class="ipa">/ˈnɔ non lɔ anˈko.ra ˈlɛt.to tu ˈkɔ.za ne ˈpɛn.si/</span><br><span class="pronuncia-guia">(Nó, non ló an-CÔ-ra LÉT-to. Tu CÓ-za ne PÊN-si?)</span></td><td>Não, ainda não o li. O que você acha dele?</td></tr>
+    <tr><td>3. Penso che sia il suo romanzo migliore. Me ne sono innamorato. <button class="audio-button" onclick="playAudio('Penso che sia il suo romanzo migliore. Me ne sono innamorato.')">🔊</button></td><td><span class="ipa">/ˈpɛn.so ke ˈsi.a il ˈsu.o roˈman.dzo miʎˈʎo.re me ne ˈso.no in.na.moˈra.to/</span><br><span class="pronuncia-guia">(PÊN-so ke SÍ-a il SÚ-o ro-MÁN-dzo mi-LHÔ-re. Me ne SÔ-no in-na-mo-RÁ-to)</span></td><td>Acho que é o melhor romance dela. Eu me apaixonei por ele.</td></tr>
+    <tr><td>4. Di solito leggi molti libri? <button class="audio-button" onclick="playAudio('Di solito leggi molti libri?')">🔊</button></td><td><span class="ipa">/di ˈsɔ.li.to ˈlɛd.dʒi ˈmol.ti ˈli.bri/</span><br><span class="pronuncia-guia">(Di SÓ-li-to LÉ-dji MÓL-ti LÍ-bri?)</span></td><td>Você geralmente lê muitos livros?</td></tr>
+    <tr><td>5. Sì, ne leggo circa due al mese. <button class="audio-button" onclick="playAudio('Sì, ne leggo circa due al mese.')">🔊</button></td><td><span class="ipa">/ˈsi ne ˈlɛɡ.ɡo ˈtʃir.ka ˈdu.e al ˈme.ze/</span><br><span class="pronuncia-guia">(Sì, ne LÉG-go TCHÍR-ca DÚ-e al MÊ-ze)</span></td><td>Sim, leio cerca de dois deles por mês.</td></tr>
+    <tr><td>6. E di film ne guardi tanti? <button class="audio-button" onclick="playAudio('E di film ne guardi tanti?')">🔊</button></td><td><span class="ipa">/e di ˈfilm ne ˈɡwar.di ˈtan.ti/</span><br><span class="pronuncia-guia">(E di film ne GUÁR-di TÁN-ti?)</span></td><td>E filmes, você assiste a muitos?</td></tr>
+    <tr><td>7. Abbastanza. Ieri ne ho visto uno bellissimo. <button class="audio-button" onclick="playAudio('Abbastanza. Ieri ne ho visto uno bellissimo.')">🔊</button></td><td><span class="ipa">/ab.baˈstan.tsa ˈjɛ.ri ne ɔ ˈvi.sto ˈu.no belˈlis.si.mo/</span><br><span class="pronuncia-guia">(Ab-bas-TÁN-tsa. IÉ-ri ne ó VÍS-to Ú-no bel-LÍS-si-mo)</span></td><td>Bastante. Ontem assisti a um belíssimo.</td></tr>
+    <tr><td>8. Davvero? Com'era la trama? <button class="audio-button" onclick="playAudio('Davvero? Com\'era la trama?')">🔊</button></td><td><span class="ipa">/davˈve.ro koˈmɛ.ra la ˈtra.ma/</span><br><span class="pronuncia-guia">(Dav-VÊ-ro? Co-MÉ-ra la TRÁ-ma?)</span></td><td>Sério? Como era o enredo?</td></tr>
+    <tr><td>9. Non voglio parlartene, non voglio rovinarti la sorpresa. <button class="audio-button" onclick="playAudio('Non voglio parlartene, non voglio rovinarti la sorpresa.')">🔊</button></td><td><span class="ipa">/non ˈvɔʎ.ʎo parˈlar.te.ne non ˈvɔʎ.ʎo ro.viˈnar.ti la sorˈpre.za/</span><br><span class="pronuncia-guia">(Non VÓ-lho par-LÁR-te-ne, non VÓ-lho ro-vi-NÁR-ti la sor-PRÊ-za)</span></td><td>Não quero te falar sobre isso, não quero estragar a surpresa para você.</td></tr>
+    <tr><td>10. Hai ragione, non ne parliamo più. <button class="audio-button" onclick="playAudio('Hai ragione, non ne parliamo più.')">🔊</button></td><td><span class="ipa">/ˈai raˈdʒo.ne non ne parˈlja.mo ˈpju/</span><br><span class="pronuncia-guia">(Ái ra-DJÔ-ne, non ne par-LIÁ-mo piú)</span></td><td>Você tem razão, não falemos mais sobre isso.</td></tr>
+    <tr><td>11. Ho comprato tre libri. Ne ho già letti due. <button class="audio-button" onclick="playAudio('Ho comprato tre libri. Ne ho già letti due.')">🔊</button></td><td><span class="ipa">/ɔ komˈpra.to tre ˈli.bri ne ɔ ˈdʒa ˈlɛt.ti ˈdu.e/</span><br><span class="pronuncia-guia">(Ó com-PRÁ-to tré LÍ-bri. Ne ó djá LÉT-ti DÚ-e)</span></td><td>Comprei três livros. Já li dois deles.</td></tr>
+    <tr><td>12. Mi servono delle penne. Ne hai qualcuna? <button class="audio-button" onclick="playAudio('Mi servono delle penne. Ne hai qualcuna?')">🔊</button></td><td><span class="ipa">/mi ˈsɛr.vo.no ˈdel.le ˈpen.ne ne ˈai kwalˈku.na/</span><br><span class="pronuncia-guia">(Mi SÉR-vo-no DÉL-le PÉN-ne. Ne ái qual-CÚ-na?)</span></td><td>Preciso de canetas. Você tem alguma (delas)?</td></tr>
+    <tr><td>13. Sì, ne ho una blu. <button class="audio-button" onclick="playAudio('Sì, ne ho una blu.')">🔊</button></td><td><span class="ipa">/ˈsi ne ɔ ˈu.na blu/</span><br><span class="pronuncia-guia">(Sì, ne ó Ú-na blu)</span></td><td>Sim, tenho uma azul.</td></tr>
+    <tr><td>14. Di quanti fogli hai bisogno? <button class="audio-button" onclick="playAudio('Di quanti fogli hai bisogno?')">🔊</button></td><td><span class="ipa">/di ˈkwan.ti ˈfɔʎ.ʎi ˈai biˈzoɲ.ɲo/</span><br><span class="pronuncia-guia">(Di QUÁN-ti FÓ-lhi ái bi-ZÔ-nho?)</span></td><td>De quantas folhas você precisa?</td></tr>
+    <tr><td>15. Ne ho bisogno di dieci. <button class="audio-button" onclick="playAudio('Ne ho bisogno di dieci.')">🔊</button></td><td><span class="ipa">/ne ɔ biˈzoɲ.ɲo di ˈdjɛ.tʃi/</span><br><span class="pronuncia-guia">(Ne ó bi-ZÔ-nho di DIÉ-tchi)</span></td><td>Preciso de dez (delas).</td></tr>
+    <tr><td>16. Hai dei fratelli? Sì, ne ho uno. <button class="audio-button" onclick="playAudio('Hai dei fratelli? Sì, ne ho uno.')">🔊</button></td><td><span class="ipa">/ˈai dei fraˈtɛl.li ˈsi ne ɔ ˈu.no/</span><br><span class="pronuncia-guia">(Ái déi fra-TÉL-li? Sì, ne ó Ú-no)</span></td><td>Você tem irmãos? Sim, tenho um.</td></tr>
+    <tr><td>17. Questo film è un capolavoro. Ne parlano tutti. <button class="audio-button" onclick="playAudio('Questo film è un capolavoro. Ne parlano tutti.')">🔊</button></td><td><span class="ipa">/ˈkwe.sto ˈfilm ɛ un ka.po.laˈvo.ro ne ˈpar.la.no ˈtut.ti/</span><br><span class="pronuncia-guia">(QUÊS-to film é un ca-po-la-VÔ-ro. Ne PÁR-la-no TÚT-ti)</span></td><td>Este filme é uma obra-prima. Todos falam dele.</td></tr>
+    <tr><td>18. Sono andato in pasticceria e ho comprato dei pasticcini. Ne vuoi uno? <button class="audio-button" onclick="playAudio('Sono andato in pasticceria e ho comprato dei pasticcini. Ne vuoi uno?')">🔊</button></td><td><span class="ipa">/ˈso.no anˈda.to in pa.stit.tʃeˈri.a e ɔ komˈpra.to dei pa.stitˈtʃi.ni ne ˈvwɔi ˈu.no/</span><br><span class="pronuncia-guia">(SÔ-no an-DÁ-to in pas-ti-tche-RÍ-a e ó com-PRÁ-to déi pas-ti-TCHÍ-ni. Ne vuói Ú-no?)</span></td><td>Fui à confeitaria e comprei uns docinhos. Você quer um (deles)?</td></tr>
+    <tr><td>19. Grazie, ne assaggio volentieri uno. <button class="audio-button" onclick="playAudio('Grazie, ne assaggio volentieri uno.')">🔊</button></td><td><span class="ipa">/ˈɡrat.tsje ne asˈsad.dʒo vo.lenˈtjɛ.ri ˈu.no/</span><br><span class="pronuncia-guia">(GRÁ-tsie, ne as-SÁ-djo vo-len-TIÉ-ri Ú-no)</span></td><td>Obrigado, provo um (deles) com prazer.</td></tr>
+    <tr><td>20. Ti è piaciuta la serie TV che ti ho consigliato? <button class="audio-button" onclick="playAudio('Ti è piaciuta la serie TV che ti ho consigliato?')">🔊</button></td><td><span class="ipa">/ti ɛ pjaˈtʃu.ta la ˈsɛ.rje tiˈvu ke ti ɔ kon.siʎˈʎa.to/</span><br><span class="pronuncia-guia">(Ti é pia-TCHÚ-ta la SÉ-rie ti-VÚ ke ti ó con-si-LHIÁ-to?)</span></td><td>Você gostou da série de TV que eu te recomendei?</td></tr>
+    <tr><td>21. Sì, moltissimo! Ho già visto tutte le puntate. Le ho viste tutte in una settimana. <button class="audio-button" onclick="playAudio('Sì, moltissimo! Ho già visto tutte le puntate. Le ho viste tutte in una settimana.')">🔊</button></td><td><span class="ipa">/ˈsi molˈtis.si.mo ɔ ˈdʒa ˈvi.sto ˈtut.te le punˈta.te le ɔ ˈvi.ste ˈtut.te in ˈu.na set.tiˈma.na/</span><br><span class="pronuncia-guia">(Sì, mol-TÍS-si-mo! Ó djá VÍS-to TÚT-te le pun-TÁ-te. Le ó VÍS-te TÚT-te in Ú-na set-ti-MÁ-na)</span></td><td>Sim, muitíssimo! Já vi todos os episódios. Vi todos eles em uma semana.</td></tr>
+    <tr><td>22. Non vale la pena parlare di questa cosa. <button class="audio-button" onclick="playAudio('Non vale la pena parlare di questa cosa.')">🔊</button></td><td><span class="ipa">/non ˈva.le la ˈpe.na parˈla.re di ˈkwe.sta ˈkɔ.za/</span><br><span class="pronuncia-guia">(Non VÁ-le la PÊ-na par-LÁ-re di QUÊS-ta CÓ-za)</span></td><td>Não vale a pena falar desta coisa.</td></tr>
+    <tr><td>23. Hai ragione, non ne vale la pena. <button class="audio-button" onclick="playAudio('Hai ragione, non ne vale la pena.')">🔊</button></td><td><span class="ipa">/ˈai raˈdʒo.ne non ne ˈva.le la ˈpe.na/</span><br><span class="pronuncia-guia">(Ái ra-DJÔ-ne, non ne VÁ-le la PÊ-na)</span></td><td>Você tem razão, não vale a pena (falar disso).</td></tr>
+    <tr><td>24. Ho scritto due pagine della mia tesi. <button class="audio-button" onclick="playAudio('Ho scritto due pagine della mia tesi.')">🔊</button></td><td><span class="ipa">/ɔ ˈskrit.to ˈdu.e ˈpa.dʒi.ne ˈdel.la ˈmi.a ˈtɛ.zi/</span><br><span class="pronuncia-guia">(Ó SCRÍT-to DÚ-e PÁ-dji-ne DÉL-la MÍ-a TÉ-zi)</span></td><td>Escrevi duas páginas da minha tese.</td></tr>
+    <tr><td>25. Bravo! Io invece non ne ho ancora scritta nessuna. <button class="audio-button" onclick="playAudio('Bravo! Io invece non ne ho ancora scritta nessuna.')">🔊</button></td><td><span class="ipa">/ˈbra.vo ˈi.o inˈve.tʃe non ne ɔ anˈko.ra ˈskrit.ta nesˈsu.na/</span><br><span class="pronuncia-guia">(BRÁ-vo! Í-o in-VÊ-tche non ne ó an-CÔ-ra SCRÍT-ta nes-SÚ-na)</span></td><td>Parabéns! Eu, por outro lado, ainda não escrevi nenhuma (delas).</td></tr>
+    <tr><td>26. Quanti caffè hai bevuto oggi? <button class="audio-button" onclick="playAudio('Quanti caffè hai bevuto oggi?')">🔊</button></td><td><span class="ipa">/ˈkwan.ti kafˈfɛ ˈai beˈvu.to ˈɔd.dʒi/</span><br><span class="pronuncia-guia">(QUÁN-ti caf-FÉ ái be-VÚ-to Ó-dji?)</span></td><td>Quantos cafés você bebeu hoje?</td></tr>
+    <tr><td>27. Ne ho bevuti già tre. <button class="audio-button" onclick="playAudio('Ne ho bevuti già tre.')">🔊</button></td><td><span class="ipa">/ne ɔ beˈvu.ti ˈdʒa tre/</span><br><span class="pronuncia-guia">(Ne ó be-VÚ-ti djá tré)</span></td><td>Já bebi três (deles).</td></tr>
+    <tr><td>28. Il regista di questo film è bravissimo, ho visto tutti i suoi film. <button class="audio-button" onclick="playAudio('Il regista di questo film è bravissimo, ho visto tutti i suoi film.')">🔊</button></td><td><span class="ipa">/il reˈdʒi.sta di ˈkwe.sto ˈfilm ɛ braˈvis.si.mo ɔ ˈvi.sto ˈtut.ti i ˈswɔ.i ˈfilm/</span><br><span class="pronuncia-guia">(Il re-DJÍS-ta di QUÊS-to film é bra-VÍS-si-mo, ó VÍS-to TÚT-ti i suói film)</span></td><td>O diretor deste filme é ótimo, eu vi todos os seus filmes.</td></tr>
+    <tr><td>29. Io invece non ne ho visto nessuno. <button class="audio-button" onclick="playAudio('Io invece non ne ho visto nessuno.')">🔊</button></td><td><span class="ipa">/ˈi.o inˈve.tʃe non ne ɔ ˈvi.sto nesˈsu.no/</span><br><span class="pronuncia-guia">(Í-o in-VÊ-tche non ne ó VÍS-to nes-SÚ-no)</span></td><td>Eu, por outro lado, não vi nenhum (deles).</td></tr>
+    <tr><td>30. Hai bisogno di qualcosa? <button class="audio-button" onclick="playAudio('Hai bisogno di qualcosa?')">🔊</button></td><td><span class="ipa">/ˈai biˈzoɲ.ɲo di kwalˈkɔ.za/</span><br><span class="pronuncia-guia">(Ái bi-ZÔ-nho di qual-CÓ-za?)</span></td><td>Você precisa de alguma coisa?</td></tr>
+    <tr><td>31. No, grazie, non ne ho bisogno. <button class="audio-button" onclick="playAudio('No, grazie, non ne ho bisogno.')">🔊</button></td><td><span class="ipa">/ˈnɔ ˈɡrat.tsje non ne ɔ biˈzoɲ.ɲo/</span><br><span class="pronuncia-guia">(Nó, GRÁ-tsie, non ne ó bi-ZÔ-nho)</span></td><td>Não, obrigado, não preciso (disso).</td></tr>
+    <tr><td>32. Quanti capitoli ha questo romanzo? <button class="audio-button" onclick="playAudio('Quanti capitoli ha questo romanzo?')">🔊</button></td><td><span class="ipa">/ˈkwan.ti kaˈpi.to.li a ˈkwe.sto roˈman.dzo/</span><br><span class="pronuncia-guia">(QUÁN-ti ca-PÍ-to-li á QUÊS-to ro-MÁN-dzo?)</span></td><td>Quantos capítulos tem este romance?</td></tr>
+    <tr><td>33. Ne ha venti. <button class="audio-button" onclick="playAudio('Ne ha venti.')">🔊</button></td><td><span class="ipa">/ne a ˈven.ti/</span><br><span class="pronuncia-guia">(Ne á VÊN-ti)</span></td><td>Tem vinte (deles).</td></tr>
+    <tr><td>34. Ho fatto molte foto in vacanza. <button class="audio-button" onclick="playAudio('Ho fatto molte foto in vacanza.')">🔊</button></td><td><span class="ipa">/ɔ ˈfat.to ˈmol.te ˈfɔ.to in vaˈkan.tsa/</span><br><span class="pronuncia-guia">(Ó FÁT-to MÓL-te FÓ-to in va-CÁN-tsa)</span></td><td>Tirei muitas fotos nas férias.</td></tr>
+    <tr><td>35. Davvero? Me ne fai vedere qualcuna? <button class="audio-button" onclick="playAudio('Davvero? Me ne fai vedere qualcuna?')">🔊</button></td><td><span class="ipa">/davˈve.ro me ne ˈfai veˈde.re kwalˈku.na/</span><br><span class="pronuncia-guia">(Dav-VÊ-ro? Me ne fái ve-DÊ-re qual-CÚ-na?)</span></td><td>Sério? Você me mostra alguma (delas)?</td></tr>
+    <tr><td>36. Certo, te ne mostro un paio. <button class="audio-button" onclick="playAudio('Certo, te ne mostro un paio.')">🔊</button></td><td><span class="ipa">/ˈtʃɛr.to te ne ˈmo.stro um ˈpa.jo/</span><br><span class="pronuncia-guia">(TCHÉR-to, te ne MÔS-tro um PÁ-io)</span></td><td>Claro, te mostro umas duas (delas).</td></tr>
+    <tr><td>37. Non me ne importa niente. <button class="audio-button" onclick="playAudio('Non me ne importa niente.')">🔊</button></td><td><span class="ipa">/non me ne imˈpɔr.ta ˈnjɛn.te/</span><br><span class="pronuncia-guia">(Non me ne im-PÓR-ta NIÊN-te)</span></td><td>Não me importo nada (com isso).</td></tr>
+    <tr><td>38. Non ne posso più di questo lavoro! <button class="audio-button" onclick="playAudio('Non ne posso più di questo lavoro!')">🔊</button></td><td><span class="ipa">/non ne ˈpɔs.so ˈpju di ˈkwe.sto laˈvo.ro/</span><br><span class="pronuncia-guia">(Non ne PÓS-so piú di QUÊS-to la-VÔ-ro!)</span></td><td>Não aguento mais (disso) este trabalho!</td></tr>
+    <tr><td>39. Ho comprato troppi vestiti. Ne ho regalati alcuni a mia sorella. <button class="audio-button" onclick="playAudio('Ho comprato troppi vestiti. Ne ho regalati alcuni a mia sorella.')">🔊</button></td><td><span class="ipa">/ɔ komˈpra.to ˈtrɔp.pi veˈsti.ti ne ɔ re.ɡaˈla.ti alˈku.ni a ˈmi.a soˈɾɛl.la/</span><br><span class="pronuncia-guia">(Ó com-PRÁ-to TRÓP-pi ves-TÍ-ti. Ne ó re-ga-LÁ-ti al-CÚ-ni a MÍ-a so-RÉL-la)</span></td><td>Comprei roupas demais. Dei algumas (delas) para minha irmã.</td></tr>
+    <tr><td>40. Che ne dici di andare al cinema stasera? <button class="audio-button" onclick="playAudio('Che ne dici di andare al cinema stasera?')">🔊</button></td><td><span class="ipa">/ke ne ˈdi.tʃi di anˈda.re al ˈtʃi.ne.ma staˈse.ra/</span><br><span class="pronuncia-guia">(Ke ne DÍ-tchi di an-DÁ-re al TCHÍ-ne-ma sta-SÊ-ra?)</span></td><td>O que você me diz (disso) de ir ao cinema esta noite?</td></tr>
+</table>
+
+<!-- Texto para Análise -->
+<h2>5. Texto para Análise: Il Cinema Italiano</h2>
+<p><strong>Leitura em Italiano:</strong></p>
+<p>
+Il cinema italiano ha una storia gloriosa. Negli anni '50 e '60, registi come Fellini, De Sica e Visconti hanno creato dei capolavori che tutto il mondo conosce. Hai mai visto "La Dolce Vita"? Se non l'hai visto, te lo consiglio. Ne parlano tutti come di un film iconico. Di quei film ne sono stati fatti tanti, e molti di questi hanno vinto l'Oscar. Per esempio, "La vita è bella" di Roberto Benigni. Ne hai sentito parlare? È una storia tragicomica sull'Olocausto. Di attori bravi, l'Italia ne ha avuti moltissimi: Marcello Mastroianni e Sophia Loren sono forse i più famosi. Anche oggi il cinema italiano produce film interessanti. Quanti ne escono ogni anno? Non lo so, ma ce ne sono sempre alcuni che vale la pena vedere.
+</p>
+<p><strong>Pergunta:</strong> De acordo com o texto, o que o narrador diz sobre o filme "La vita è bella"?</p>
+<ol type="A">
+  <li>Che è un film poco conosciuto fuori dall'Italia.</li>
+  <li>Che è una commedia leggera senza temi seri.</li>
+  <li>Che è un film famoso di Roberto Benigni, una storia tragicomica sull'Olocausto.</li>
+</ol>
+
+<!-- Exercícios -->
+<h2>6. Exercícios de Fixação 📝</h2>
+<div class="secao-exercicios">
+  <h4>Exercícios</h4>
+  <ol class="exercise-list">
+    <li>Substitua a parte em negrito por "ne": "Voglio <strong>due fette</strong> di torta." -> _________ voglio due.</li>
+    <li>Complete a frase com "ne" e o particípio correto: "Quante email hai scritto? _________ ho scritt_________ solo una."</li>
+    <li>Substitua a parte em negrito por "ne": "Hai bisogno <strong>di aiuto</strong>?" -> _________ hai bisogno?</li>
+    <li>Traduza para o italiano: "Quantos irmãos você tem? Tenho dois (deles)."</li>
+    <li>Complete a frase com "ne" e o particípio correto: "Ho comprato delle mele e _________ ho già mangiat_________ una."</li>
+    <li>Substitua a parte em negrito por "ne": "Parliamo spesso <strong>di politica</strong>." -> _________ parliamo spesso.</li>
+    <li>Traduza para o italiano: "Eu não sei nada sobre isso."</li>
+    <li>Complete a frase com "ne" e o particípio correto: "Quanti caffè hai bevuto? _________ ho bevut_________ troppi!"</li>
+    <li>Substitua a parte em negrito por "ne": "Sono sicuro <strong>di questa cosa</strong>." -> _________ sono sicuro.</li>
+    <li>Traduza para o italiano: "Eu não aguento mais!"</li>
+  </ol>
+</div>
+
+<!-- Pronúncia -->
+<h2>8. Pronúncia e Repetição 🔉</h2>
+<div class="nota-dica">
+  <h4>Dica de Pronúncia: O Som do `GL`</h4>
+  <p>Na aula passada, vimos o som de `GLI` ("lh"). Mas atenção: quando `GL` não é seguido por `i`, o som geralmente é duro, como em português.</p>
+  <ul>
+    <li><strong>GL + a, o, u:</strong> O som é de "gl", como em "glória".
+      <ul>
+        <li>Ex: <strong>glo</strong>bo, an<strong>gle</strong>se, <strong>gla</strong>ciale.</li>
+      </ul>
+    </li>
+    <li><strong>GLI:</strong> O som é de "lh", como vimos.
+      <ul>
+        <li>Ex: fi<strong>gli</strong>o, fami<strong>gli</strong>a, consi<strong>gli</strong>are.</li>
+      </ul>
+    </li>
+  </ul>
+   <p>A pronúncia correta de palavras como `inglese` (in-GLÊ-ze) e `consiglio` (con-SÍ-lho) mostra um bom domínio da fonética italiana.</p>
+</div>
+
+<!-- Expressões culturais -->
+<h2>9. Expressões Culturais 🇮🇹</h2>
+<div class="bloco-cultural">
+  <h4>Il Premio Strega</h4>
+  <p>Quando se fala de livros na Itália, o prêmio literário mais importante e prestigioso é o <strong>"Premio Strega"</strong>. Fundado em 1947 em Roma, no salão literário de Maria e Goffredo Bellonci, o prêmio é patrocinado pela família Alberti, produtora do famoso licor Strega (daí o nome). Todos os anos, uma grande júri de especialistas e amantes da literatura, chamados de "Amici della Domenica", vota para eleger o melhor livro de ficção publicado na Itália no último ano. Vencer o Premio Strega garante ao autor grande prestígio e um enorme sucesso de vendas. Se você quiser ler um bom livro italiano contemporâneo, procurar os vencedores do Premio Strega dos últimos anos é sempre uma ótima escolha.</p>
+</div>
+
+<!-- Resumo -->
+<h2>10. Resumo da Aula 📑</h2>
+<ul>
+  <li>A partícula <strong>ne</strong> substitui substantivos introduzidos pela preposição <strong>di</strong> ou por uma expressão de quantidade.</li>
+  <li>Uso de quantidade: <em>Quanti libri hai? <strong>Ne</strong> ho tre.</em> (Substitui "di libri").</li>
+  <li>Uso de argumento: <em>Cosa pensi di questo film? <strong>Ne</strong> penso bene.</em> (Substitui "di questo film").</li>
+  <li>No Passato Prossimo, o particípio concorda com a coisa que <strong>ne</strong> substitui, se a quantidade for especificada (<em>Ne ho lett<strong>i</strong> tre</em>).</li>
+</ul>
+
+<!-- Desafio -->
+<h2>11. Desafio da Aula 🚀</h2>
+<p>Imagine que um amigo te pergunta sobre os filmes que você viu recentemente. Escreva um mini-diálogo de 3 linhas. Seu amigo pergunta quantos filmes você viu. Você responde usando "ne" e o Passato Prossimo, e depois faz uma pergunta a ele sobre o tema usando "ne". Exemplo: <em>Amico: "Quanti film hai visto questo mese?" Tu: "Ne ho visti quattro. E tu, ne hai visto qualcuno di interessante?"</em>. <em>Buona visione!</em> (Bom filme!)</p>
+
+<!-- Gabarito -->
+<h2>12. Gabarito 📝</h2>
+<div class="gabarito-section">
+  <h4>Seção 5: Texto para Análise</h4>
+  <p>Resposta correta: <strong>C</strong> (Che è un film famoso di Roberto Benigni, una storia tragicomica sull'Olocausto.)</p>
+  <h4>Seção 6: Exercícios de Fixação</h4>
+  <ol>
+    <li>Ne</li>
+    <li>Ne ho scritta</li>
+    <li>Ne</li>
+    <li>Quanti fratelli hai? Ne ho due.</li>
+    <li>ne ho già mangiata</li>
+    <li>Ne</li>
+    <li>Non ne so niente.</li>
+    <li>Ne ho bevuti</li>
+    <li>Ne</li>
+    <li>Non ne posso più!</li>
+  </ol>
+</div>
+
+<!-- Script para tocar o áudio -->
+<script>
+    function playAudio(text) {
+      // Verifica se o navegador suporta a API
+      if ('speechSynthesis' in window) {
+        // Cancela qualquer áudio que esteja tocando
+        window.speechSynthesis.cancel();
+        
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'it-IT'; // Define o idioma para italiano
+        utterance.rate = 0.9; // Velocidade um pouco mais lenta para clareza
+        
+        window.speechSynthesis.speak(utterance);
+      } else {
+        alert("Desculpe, seu navegador não suporta a funcionalidade de áudio.");
+      }
+    }
+</script>
+
+</body>
+</html>
